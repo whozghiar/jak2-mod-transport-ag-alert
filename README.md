@@ -12,7 +12,7 @@
 > This mod moved from the `jak2/features/transport-ag/alert` branch of [whozghiar/jak-project](https://github.com/whozghiar/jak-project) to this repository. Earlier releases stay installable from the launcher catalog.
 
 ## 📖 Overview
-While Haven City is on **alert (level ≥ 1)**, a **Crimson Guard Troop Transport** (`transport-ag`, the retail drop-ship) descends near the player roughly **once per minute**, deploys a squad of Crimson Guards, and departs. It is a scripted reinforcement actor tied to the city alert system.
+When Jak alerts the Krimzon Guard, the troop transport descends near the player and deploys guard units to eliminate Jak. Spawn rate: one per minute.
 
 - **Target Game:** Jak 2
 - **Repository:** [`whozghiar/jak2-mod-transport-ag-alert`](https://github.com/whozghiar/jak2-mod-transport-ag-alert)
